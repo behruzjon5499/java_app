@@ -1,0 +1,20 @@
+server:
+  port: 8081       # Server porti (kerak bo‘lsa o‘zgartirsa bo‘ladi)
+  servlet:
+    context-path: /    # API’lar uchun asosiy yo‘l (masalan: /api deb yozsa /api/hello bo‘ladi)
+
+spring:
+  application:
+    name: swagger-demo-java11   # Loyiha nomi (Swagger sahifasida ko‘rinadi)
+  main:
+    allow-bean-definition-overriding: true
+
+# Logging (konsolda loglarni yaxshiroq ko‘rish uchun)
+logging:
+  level:
+    root: INFO
+    org.springframework.web: DEBUG
+
+swagger:
+  #  path: /services-gateway-backend-app-dev-service/
+  path: /
